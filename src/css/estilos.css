@@ -194,7 +194,7 @@ header {
 .home .informacoes .endereço {
 	background-color: rgba(44, 102, 147, 0.5);
 	max-width: 320px;
-	/*	border: 1px solid #fff;*/
+	border: 1px solid #fff;
 	border-radius: 15px;
 	padding: 10px 15px;
 	font-size: 24px;
