@@ -274,7 +274,7 @@ header {
 .home .container-foto-principal .foto-video {
 	box-shadow: 0 0 10px #fff;
 	border-radius: 50%;
-	max-width: 450px;
+/*	max-width: 450px;*/
 	text-align: center;
 	justify-content: center;
 	position: relative;
@@ -289,7 +289,7 @@ header {
 }
 
 .home .container-foto-principal .foto-video img {
-	height: 100%;
+	/*height: 100%;*/
 	border-radius: 50%;
 	position: relative;
 	top: 0;
