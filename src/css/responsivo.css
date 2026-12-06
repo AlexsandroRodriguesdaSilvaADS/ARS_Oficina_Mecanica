@@ -238,6 +238,10 @@
         width: 300px;
     }
 
+    .home .informacoes .endereço {
+        font-size: 18px;
+    }
+
     .home .agendamento-ul {
         justify-content: center;
         flex-wrap: wrap;
