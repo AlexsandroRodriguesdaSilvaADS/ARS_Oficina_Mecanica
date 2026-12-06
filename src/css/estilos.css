@@ -301,6 +301,7 @@ header {
 .overlay {
 	background: url("../imagens/logo-p.png") center / cover no-repeat;
 	display: none;
+	border: 1px solid #fff;
 	position: fixed;
 	width: 95%;
 	max-width: 500px;
