@@ -142,15 +142,15 @@
     }
 
     .cabecalho .menu-section.on {
-        /*background: url("../imagens/supra.jpg") center / cover no-repeat;*/
-        /*background-color: rgba(0, 0, 0, 0.5);*/
-        background-color: #212529;
-        /*border-left: 1px solid black;*/
+        /*background: url("../imagens/supra.jpg") center / cover no-repeat;
+        /*background-color: rgba(0, 0, 0, 0.5);
+        border-left: 1px solid black;*/
+        background-color: rgba(0, 0, 0, 0.25);
         position: fixed;
         top: 0;
         right: 0;
         height: 100%;
-        width: 80px;
+        width: 20%;
         display: flex;
         justify-content: center;
         align-items: center;

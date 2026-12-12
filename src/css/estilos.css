@@ -17,8 +17,8 @@ body {
 }
 
 header {
-	background-color: #212529;
-	border-bottom: 1px black solid;
+/*	background-color: #212529;
+	border-bottom: 1px black solid;*/
 	margin: auto;
 	position: sticky;
 	top: 0;
