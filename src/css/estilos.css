@@ -17,6 +17,7 @@ body {
 }
 
 header {
+	background-color: rgba(0, 0, 0, 0.3);
 /*	background-color: #212529;
 	border-bottom: 1px black solid;*/
 	margin: auto;
@@ -300,7 +301,7 @@ header {
 
 /* OVERLAY-FORMULÁRIO */
 .overlay {
-	background: url("../imagens/logo-p.png") center / cover no-repeat;
+/*	background: url("../imagens/logo-p.png") center / cover no-repeat;*/
 	display: none;
 	border: 1px solid #fff;
 	position: fixed;
@@ -315,11 +316,17 @@ header {
 }
 
 .popup {
-	background-color: rgba(44, 102, 147, 0.5);
+/*	background-color: rgba(44, 102, 147, 1);*/
+	background: url("../imagens/logo-p.png") center / cover no-repeat;
 	border: 1px black solid;
 	padding: 20px;
 	text-align: center;
 	box-sizing: border-box;
+}
+
+.popup h2 {
+	color: gray;
+	background-color: #fff;
 }
 
 .popup form {
@@ -339,6 +346,7 @@ header {
 	height: 30px;
 	padding: 5px;
 	font-size: 15px;
+	margin-top: 20px;
 }
 
 .popup form #dataHora {
@@ -349,6 +357,7 @@ header {
 	background-color: #fff;
 	padding: 5px;
 	font-size: 15px;
+	margin-top: 20px;
 }
 
 .popup form .botoes {
