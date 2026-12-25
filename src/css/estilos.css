@@ -407,10 +407,10 @@ header {
 }
 
 .painel-lateral .player-container {
-	background-color: #2C6693;
+	background-color: rgba(0, 0, 0, 1);
 	/*border: 1px black solid;*/
-	margin: 5px;
 	padding: 10px;
+	margin: 5px;
 	border-radius: 10px;
 	width: 300px;
 	height: 280px;
@@ -466,10 +466,10 @@ header {
 }
 
 .painel-lateral .text-container {
-	background-color: #2C6693;
+	background-color: rgba(0, 0, 0, 1);
 	/*border: 1px black solid;*/
 	padding: 2px;
-	margin: 5px;
+	margin-left: 5px;
 	border-radius: 10px;
 	min-width: 36vw;
 	height: 280px;
