@@ -336,7 +336,8 @@
     }
 
     .dicas-main {
-        background-color: rgba(21, 60, 93, 0.7);
+        /*background-color: rgba(21, 60, 93, 0.7);*/
+        background-color: rgba(0, 0, 0, 0.3);
         display: flex;
         margin: auto;
         padding: 2px;
